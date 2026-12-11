@@ -46,7 +46,7 @@
     <h3 id="Abstract">Abstract</h3>
     <hr>
     <p class="ex1">
-    <pre>
+    <pre id="abstract">
 The stars above were seen by all of humanity for thousands of years.
 Shining from the skies invoking curiosity about what lies beyond, and yet unreachable
 for the largest part of history. That changed with the first artificial satellite “Sputnik 1”
@@ -60,12 +60,12 @@ ranging from 160 km to 2000 km will be considered.
 
     </pre>
     </p>
-    <hr>
 
+    <hr>
     <h3 id="Introduction">Introduction</h3>
     <hr>
     <p class="ex1">
-    <pre>
+    <pre id="Introduction_InText">
 Space debris in LEO consist of dead satellites, spent rocket stages, fragments from collisions,
 deliberate destruction, and many more (Sophie Kaineg, 2019).
 According to the ESA Space Debris Office (2026) report, by early 2026 there was approximately
@@ -75,12 +75,15 @@ payloads. That means that even when considering only the larger objects, space d
 of all tracked orbital objects.
     </pre>
     </p>
+    
     <hr>
-      
-    <h3 id=”Why”>Why are space debris objects a problem</h3>
+      <h3 id="Analysis and Discussion">Analysis and Discussion</h3>
+
+    <hr>
+    <h3>Why are space debris objects a problem</h3>
     <hr>
     <p class="ex1">
-    <pre>
+    <pre id="one">
 With this many non-manoeuvrable space objects, what used to be a small chance of collision became an inevitability.
 A collision in LEO has an average relative velocity of 7000 m/s which results in creation of thousands of
 smaller fragments, with a large portion of them remaining in orbit. There has been 661 confirmed on-orbit
@@ -93,10 +96,10 @@ another collision occurring, indefinitely halting the development and exploratio
     </p>
     <hr>
       
-    <h3 id=”done”>What is done about the problem</h3>
+    <h3>What is done about the problem</h3>
     <hr>
     <p class="ex1">
-    <pre>
+    <pre id="two">
 As the danger of space debris became apparent, many space agencies have taken actions to mitigate the risks.
 Guidelines have taken place to have end of life planning for launched missions, limit the overall time a payload
 spends in LEO, and have objects serving no function but remaining maneuverable deorbit safely (IADC, 2025).
@@ -109,10 +112,10 @@ damage caused to other states, or personal property in space.
     </p>
     <hr>
 
-    <h3 id=”obstacles”>What are the obstacles to removing space debris</h3>
+    <h3>What are the obstacles to removing space debris</h3>
     <hr>
     <p class="ex1">
-    <pre>
+    <pre id="three">
 Despite the actions being taken to decrease the dangers and impacts of the space debris problem,
 this very same problem is still growing with time. This is because of a multitude of factors involving economic, technological,
 legal, and political challenges. Economically there is very little incentive, considering many objects in need of
@@ -127,10 +130,10 @@ may be used instead as an anti-satellite (ASAT) weapon, strategically targeting 
     </p>
     <hr>
 
-    <h3 id=”Conclusions”>Conclusions</h3>
+    <h3>Conclusions</h3>
     <hr>
     <p class="ex1">
-    <pre>
+    <pre id="four">
 The space debris will remain a problem for a long time. Even with no further space missions taking place, the cascade of collisions
 may occur within the next century (ESA Space Debris Office, 2026). However, it remains a probability, rather than a proven fact,
 and that probability is lowered with every action taken to remove already existing debris and preventing the introduction of new pieces.
@@ -167,9 +170,6 @@ Available at:<a href=”https://conference.sdo.esoc.esa.int/proceedings/sdc8/pap
     </p>
     <hr>
 
-    
-    <a href=”https://www.icevirtuallibrary.com/doi/full/10.1680/jbren.21.00034”>Toshihiko et al
-    (2023).</a>
     <!table of contents>
     <table>
 
@@ -186,19 +186,7 @@ Available at:<a href=”https://conference.sdo.esoc.esa.int/proceedings/sdc8/pap
     </tr>
       
     <tr>
-      <td><a href="#Why">Why are space debris objects a problem</td>
-    </tr>
-      
-    <tr>
-      <td><a href="#done">What is done about the problem</td>
-    </tr>
-      
-    <tr>
-      <td><a href="#obstacles">What are the obstacles to removing space debris</td>
-    </tr>
-      
-    <tr>
-      <td><a href="#Conclusions">Conclusions</td>
+      <td><a href="#Analysis and Discussion">Analysis and Discussion</td>
     </tr>
       
     <tr>
@@ -278,10 +266,14 @@ Available at:<a href=”https://conference.sdo.esoc.esa.int/proceedings/sdc8/pap
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
+    const abstractCount = displayWordCount("abstract");
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const oneCount = displayWordCount("one");
+    const twoCount = displayWordCount("two");
+    const threeCount = displayWordCount("three");
+    const fourCount = displayWordCount("four");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = abstractCount + IntroductionCount + oneCount + twoCount + threeCount + fourCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
